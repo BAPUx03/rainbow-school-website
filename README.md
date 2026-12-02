@@ -1,3 +1,9 @@
+<div align="center">
+
+![Rainbow School Website](https://readme-typing-svg.demolab.com?font=Inter&size=26&pause=1200&color=7C3AED&center=true&vCenter=true&width=760&height=70&lines=Rainbow%20School%20Website;Professional+web+project)
+
+</div>
+
 # 🌈 Rainbow Kids Academy
 
 A modern, playful preschool website for Rainbow Kids Academy - Where Every Child Shines Bright!
